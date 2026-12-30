@@ -2,6 +2,9 @@
 
 A privacy-first scam-awareness app built with React, JavaScript regular expressions, Tailwind CSS, and custom CSS. The checker runs entirely in the browser; it does not save or send the text you enter.
 
+LIVE LINK  =   https://upi-scam-checker-check-before-you-p.vercel.app/check
+
+
 ## Run locally
 
 1. Install Node.js 20 or newer.
